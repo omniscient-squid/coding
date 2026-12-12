@@ -1,0 +1,46 @@
+:root {
+	/* Colors*/
+	--textdark: #2d302c;
+	--textgrey: #b5b5b5;
+	--bg: #000000;
+	--texthue: #f35e35;
+}
+
+a:hover {
+	color: var(--textdark);
+}
+
+/* Global */
+
+body {
+	font-family: 'Courier New', Courier, monospace;
+	font-size: 4rem;
+	color: var(--textgrey);
+	background-color: var(--bg);
+	text-transform: uppercase;
+}
+
+body:has(a:hover) {
+      background-color: var(--textgrey);
+ }
+
+h1 {
+	text-align: center;
+	font-size: 8rem;
+	margin: 4rem 4rem 4rem 4rem;
+	text-transform: uppercase;
+	color: var(--textdark);
+	line-height: 1;
+	font-family: "Helvetica";
+}
+
+.projects {
+	line-height: 5;
+	text-align: center;
+	font-size: 1rem;
+	margin: 4rem 4rem 4rem 4rem;
+
+	em {
+		font-size: 5rem;
+	}
+}
